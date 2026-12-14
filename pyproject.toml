@@ -1,0 +1,25 @@
+[project]
+name = "dictionary"
+version = "0.1.0"
+description = "MCP server for the Free Dictionary API"
+readme = "README.md"
+authors = [
+    { name = "Alfonso Corona", email = "coronaalfonr@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "httpx2>=2.18.1",
+    "mcp[cli]>=2.3.0",
+]
+
+[project.scripts]
+dictionary = "dictionary:main"
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
